@@ -287,7 +287,6 @@
   <img src="stats/activity.svg?v=2026-12-09T20%3A34%3A53.435Z" width="100%" alt="Commits per day over the last 30 days" />
   <img src="stats/languages.svg?v=2026-12-09T20%3A34%3A53.435Z" width="100%" alt="Primary languages of public repositories" />
 </p>
-<p align="center"><sub>Refreshed by GitHub Actions from public GitHub data. Daily snapshot commits are labelled <code>[automated]</code>. Data: <a href="stats/metrics.json">stats/metrics.json</a></sub></p>
 <!-- d9911-stats:end -->
 
 <p align="center">
