@@ -1,0 +1,15 @@
+{
+  "login": "d9911",
+  "output": "stats",
+  "readme": {
+    "start": "<!-- d9911-stats:start -->",
+    "end": "<!-- d9911-stats:end -->"
+  },
+  "palette": {
+    "background": "#0b100a",
+    "ink": "#eaffdf",
+    "accent": "#7fff00",
+    "dim": "#8fae78",
+    "paper": "#162112"
+  }
+}

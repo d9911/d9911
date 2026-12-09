@@ -1,0 +1,56 @@
+name: Daily profile snapshot
+on:
+  schedule:
+    # Four attempts per day (UTC). Minute 23 avoids the busy top of the hour.
+    # The first successful run of a UTC day makes the snapshot commit,
+    # later runs only re-check and skip the commit.
+    - cron: '23 1,7,13,19 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: daily-snapshot
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: true
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+      - name: Offline tests
+        run: node --test tools/stats/stats.test.mjs
+      - name: Refresh charts; reserve at most one snapshot commit per UTC day
+        id: snapshot
+        run: node tools/stats/daily.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Resolve the profile owner's commit identity
+        if: steps.snapshot.outputs.updated == 'true'
+        id: author
+        run: node tools/stats/author.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit and push the daily snapshot
+        if: steps.snapshot.outputs.updated == 'true'
+        env:
+          SNAPSHOT_DAY: ${{ steps.snapshot.outputs.snapshot_day }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          GIT_AUTHOR_NAME: ${{ steps.author.outputs.name }}
+          GIT_AUTHOR_EMAIL: ${{ steps.author.outputs.email }}
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          git add -- stats/today.svg stats/activity.svg stats/languages.svg stats/metrics.json stats/refresh.json README.md
+          git commit -m "chore(stats): daily snapshot ${SNAPSHOT_DAY} [automated]"
+          # If you pushed in the meantime, replay the snapshot on top (no force push).
+          git pull --rebase origin "${DEFAULT_BRANCH}"
+          git push origin "HEAD:${DEFAULT_BRANCH}"

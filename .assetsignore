@@ -11,3 +11,6 @@ LICENSE
 wrangler.jsonc
 src/index.js
 src/sprite
+.github
+tools
+stats/refresh.json
