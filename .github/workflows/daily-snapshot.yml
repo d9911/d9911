@@ -1,10 +1,13 @@
 name: Daily profile snapshot
 on:
   schedule:
-    # Four attempts per day (UTC). Minute 23 avoids the busy top of the hour.
-    # The first successful run of a UTC day makes the snapshot commit,
-    # later runs only re-check and skip the commit.
-    - cron: '23 1,7,13,19 * * *'
+    # GitHub runs schedules in UTC (the server's day). The new day starts at 00:00 UTC.
+    # Scheduled runs are often delayed or skipped, especially around 00:00 UTC,
+    # so there are many attempts right after midnight plus a few safety nets later.
+    # The first successful run of a UTC day makes the ONE snapshot commit;
+    # every later run that day only refreshes and skips the commit.
+    - cron: '7,37 0-5 * * *'
+    - cron: '23 8,11,14,17,20,23 * * *'
   workflow_dispatch:
 permissions:
   contents: read
