@@ -1,0 +1,596 @@
+{
+ "3205": {
+  "pushedAt": "2023-03-15T06:32:29Z",
+  "bytes": {
+   "JavaScript": 7888,
+   "CSS": 800,
+   "HTML": 567
+  }
+ },
+ "adept-test-task": {
+  "pushedAt": "2023-03-15T06:41:19Z",
+  "bytes": {
+   "JavaScript": 32177,
+   "HTML": 517
+  }
+ },
+ "ai-interface": {
+  "pushedAt": "2026-05-26T18:15:28Z",
+  "bytes": {
+   "TypeScript": 34600,
+   "JavaScript": 17695,
+   "CSS": 3881,
+   "SCSS": 3486,
+   "Makefile": 1890,
+   "HTML": 358
+  }
+ },
+ "alcatel-usb-desk": {
+  "pushedAt": "2026-11-15T23:20:49Z",
+  "bytes": {
+   "PowerShell": 67996,
+   "C#": 29667,
+   "Makefile": 1772,
+   "Batchfile": 341
+  }
+ },
+ "apache-superset-custom": {
+  "pushedAt": "2026-06-01T22:09:32Z",
+  "bytes": {
+   "Shell": 17077,
+   "Python": 10519,
+   "Dockerfile": 3106,
+   "Makefile": 1153
+  }
+ },
+ "array-compression": {
+  "pushedAt": "2026-05-31T13:28:55Z",
+  "bytes": {
+   "JavaScript": 8028,
+   "HTML": 4761
+  }
+ },
+ "Authora": {
+  "pushedAt": "2026-10-18T14:40:00Z",
+  "bytes": {
+   "TypeScript": 575129,
+   "JavaScript": 246281,
+   "SCSS": 85353,
+   "HTML": 11931,
+   "Makefile": 5757,
+   "Shell": 4220,
+   "Dockerfile": 1769
+  }
+ },
+ "Baikal-Minerals-test": {
+  "pushedAt": "2023-06-30T10:30:29Z",
+  "bytes": {
+   "Python": 8549
+  }
+ },
+ "BriefDecoderLite": {
+  "pushedAt": "2026-06-24T21:56:14Z",
+  "bytes": {
+   "Python": 54941,
+   "TypeScript": 11708,
+   "Makefile": 8664,
+   "Dockerfile": 2361,
+   "Shell": 976,
+   "HTML": 780,
+   "Mako": 593
+  }
+ },
+ "bth-catalog-system": {
+  "pushedAt": "2026-06-20T05:16:03Z",
+  "bytes": {
+   "Vue": 51850,
+   "PHP": 40655,
+   "Makefile": 6030,
+   "JavaScript": 985,
+   "TypeScript": 674,
+   "Blade": 443,
+   "HTML": 313,
+   "CSS": 23
+  }
+ },
+ "Calculator-adaptation": {
+  "pushedAt": "2026-08-29T20:40:38Z",
+  "bytes": {
+   "CSS": 12307,
+   "JavaScript": 11175,
+   "HTML": 7458
+  }
+ },
+ "chopsticks": {
+  "pushedAt": "2023-06-27T19:51:12Z",
+  "bytes": {
+   "HTML": 58394,
+   "SCSS": 44140,
+   "Pug": 8601,
+   "JavaScript": 3431
+  }
+ },
+ "climber": {
+  "pushedAt": "2022-07-22T14:28:16Z",
+  "bytes": {
+   "JavaScript": 4186,
+   "CSS": 3757,
+   "HTML": 2014
+  }
+ },
+ "ColorFlow": {
+  "pushedAt": "2026-08-29T20:40:42Z",
+  "bytes": {
+   "JavaScript": 70687,
+   "CSS": 12786,
+   "HTML": 9659
+  }
+ },
+ "CRMDataWarehouse": {
+  "pushedAt": "2026-07-02T22:23:59Z",
+  "bytes": {
+   "Python": 30922,
+   "HTML": 18876,
+   "CSS": 15342,
+   "PLpgSQL": 13194,
+   "Makefile": 11590,
+   "JavaScript": 6253,
+   "Mermaid": 1483,
+   "Dockerfile": 577
+  }
+ },
+ "d9911": {
+  "pushedAt": "2026-12-09T21:30:34Z",
+  "bytes": {
+   "JavaScript": 32924,
+   "CSS": 31282,
+   "HTML": 29013,
+   "Shell": 1206
+  }
+ },
+ "Dice": {
+  "pushedAt": "2026-08-29T20:40:48Z",
+  "bytes": {
+   "JavaScript": 20677,
+   "CSS": 14365,
+   "HTML": 7415,
+   "Makefile": 356
+  }
+ },
+ "DigitRoller": {
+  "pushedAt": "2026-08-29T20:40:49Z",
+  "bytes": {
+   "JavaScript": 16334,
+   "CSS": 13103,
+   "HTML": 6909
+  }
+ },
+ "dverifalko": {
+  "pushedAt": "2023-06-27T10:12:45Z",
+  "bytes": {
+   "HTML": 634512,
+   "JavaScript": 10191,
+   "CSS": 4773
+  }
+ },
+ "FocusWord": {
+  "pushedAt": "2026-10-21T07:36:26Z",
+  "bytes": {
+   "TypeScript": 33318,
+   "JavaScript": 27652,
+   "CSS": 14714,
+   "HTML": 12791,
+   "Makefile": 863
+  }
+ },
+ "gamakay-tk75he-macos-rgb": {
+  "pushedAt": "2026-09-11T10:47:24Z",
+  "bytes": {
+   "JavaScript": 29623,
+   "Python": 14634,
+   "Swift": 6810,
+   "Makefile": 1921,
+   "Shell": 344
+  }
+ },
+ "gis-test": {
+  "pushedAt": "2023-11-10T20:35:37Z",
+  "bytes": {
+   "PHP": 90171,
+   "Blade": 27130,
+   "CSS": 3968,
+   "JavaScript": 178
+  }
+ },
+ "Grunkel-LED-3211GOO": {
+  "pushedAt": "2026-10-21T12:18:46Z",
+  "bytes": {
+   "Python": 101983,
+   "Java": 29914,
+   "Makefile": 9182
+  }
+ },
+ "IconForge": {
+  "pushedAt": "2026-08-29T20:40:52Z",
+  "bytes": {
+   "JavaScript": 61935,
+   "HTML": 33136,
+   "CSS": 24582
+  }
+ },
+ "image64": {
+  "pushedAt": "2026-08-29T20:40:25Z",
+  "bytes": {
+   "CSS": 14343,
+   "JavaScript": 10790,
+   "HTML": 6833
+  }
+ },
+ "insurance-online-test": {
+  "pushedAt": "2023-06-28T09:56:50Z",
+  "bytes": {
+   "PHP": 5527
+  }
+ },
+ "introductory-jinja": {
+  "pushedAt": "2026-10-28T23:36:02Z",
+  "bytes": {
+   "Python": 108770,
+   "CSS": 65580,
+   "HTML": 43388,
+   "Mermaid": 36743,
+   "JavaScript": 16562,
+   "Makefile": 14692,
+   "Shell": 1445,
+   "Dockerfile": 1001,
+   "Mako": 494
+  }
+ },
+ "InvoiceGuard": {
+  "pushedAt": "2026-06-17T12:17:01Z",
+  "bytes": {
+   "TypeScript": 135221,
+   "Makefile": 3585,
+   "CSS": 1331,
+   "Dockerfile": 1081,
+   "JavaScript": 1049
+  }
+ },
+ "KeyScribe": {
+  "pushedAt": "2026-10-26T16:05:36Z",
+  "bytes": {
+   "Rust": 168824,
+   "Python": 28573,
+   "JavaScript": 2656,
+   "Inno Setup": 912,
+   "Makefile": 466,
+   "PowerShell": 442,
+   "Shell": 161
+  }
+ },
+ "landing-backend": {
+  "pushedAt": "2026-05-27T19:41:27Z",
+  "bytes": {
+   "HTML": 29920,
+   "TypeScript": 25764,
+   "CSS": 20242,
+   "Makefile": 5155,
+   "Dockerfile": 1544,
+   "JavaScript": 423
+  }
+ },
+ "landing_backend": {
+  "pushedAt": "2026-05-20T12:22:38Z",
+  "bytes": {
+   "TypeScript": 14281,
+   "HTML": 12288,
+   "CSS": 9582,
+   "Makefile": 4090,
+   "Dockerfile": 1544,
+   "JavaScript": 423
+  }
+ },
+ "Launch": {
+  "pushedAt": "2025-11-21T14:04:54Z",
+  "bytes": {
+   "JavaScript": 330898,
+   "CSS": 19491,
+   "HTML": 965
+  }
+ },
+ "LeadKeeper": {
+  "pushedAt": "2026-06-03T09:11:06Z",
+  "bytes": {
+   "Python": 27176,
+   "TypeScript": 22112,
+   "HTML": 15485,
+   "CSS": 12600,
+   "Makefile": 9285,
+   "Batchfile": 4417
+  }
+ },
+ "LeatherHeritage": {
+  "pushedAt": "2026-07-02T21:24:29Z",
+  "bytes": {
+   "HTML": 1280524,
+   "Python": 60795,
+   "CSS": 20554
+  }
+ },
+ "MarkMirror": {
+  "pushedAt": "2026-08-29T20:41:06Z",
+  "bytes": {
+   "JavaScript": 245184,
+   "CSS": 46390,
+   "HTML": 35258
+  }
+ },
+ "nest-rmq-telegram": {
+  "pushedAt": "2026-05-27T21:09:17Z",
+  "bytes": {
+   "TypeScript": 169840,
+   "Makefile": 8541,
+   "Dockerfile": 3214,
+   "CSS": 2233,
+   "HTML": 311
+  }
+ },
+ "notification-preferences": {
+  "pushedAt": "2026-05-31T13:31:50Z",
+  "bytes": {
+   "TypeScript": 158466,
+   "HTML": 5076,
+   "CSS": 1800,
+   "Makefile": 1062,
+   "Dockerfile": 385
+  }
+ },
+ "NPCIRS-website": {
+  "pushedAt": "2023-02-25T00:53:25Z",
+  "bytes": {
+   "JavaScript": 18070,
+   "CSS": 1377,
+   "HTML": 778,
+   "Shell": 41
+  }
+ },
+ "obf-minify-build": {
+  "pushedAt": "2026-12-09T03:05:30Z",
+  "bytes": {
+   "JavaScript": 102684,
+   "HTML": 7214,
+   "Shell": 4516,
+   "CSS": 1595,
+   "Makefile": 493,
+   "Dockerfile": 110
+  }
+ },
+ "Onellect-test-task": {
+  "pushedAt": "2024-01-10T07:29:56Z",
+  "bytes": {
+   "JavaScript": 4711,
+   "HTML": 884,
+   "CSS": 215
+  }
+ },
+ "optimal-sity-test": {
+  "pushedAt": "2023-06-28T10:02:39Z",
+  "bytes": {
+   "HTML": 4617,
+   "CSS": 1124
+  }
+ },
+ "pass_grenade": {
+  "pushedAt": "2023-06-06T02:28:46Z",
+  "bytes": {
+   "JavaScript": 31723,
+   "HTML": 474,
+   "CSS": 169
+  }
+ },
+ "pharmafuse-catalog": {
+  "pushedAt": "2026-10-07T05:05:31Z",
+  "bytes": {
+   "TypeScript": 108664,
+   "Shell": 16273,
+   "Makefile": 9949,
+   "JavaScript": 4294,
+   "Dockerfile": 1201
+  }
+ },
+ "PiStream": {
+  "pushedAt": "2026-10-26T16:03:18Z",
+  "bytes": {
+   "Rust": 175804,
+   "Python": 34974,
+   "Shell": 14574,
+   "JavaScript": 2384,
+   "Inno Setup": 912,
+   "PowerShell": 482,
+   "Makefile": 365
+  }
+ },
+ "PoolWise": {
+  "pushedAt": "2026-07-03T15:36:41Z",
+  "bytes": {
+   "TypeScript": 57221,
+   "Makefile": 3312,
+   "CSS": 1843,
+   "JavaScript": 633,
+   "Dockerfile": 214
+  }
+ },
+ "ProgressTerra-test": {
+  "pushedAt": "2023-08-30T07:49:52Z",
+  "bytes": {
+   "TypeScript": 6637,
+   "SCSS": 1676,
+   "CSS": 578,
+   "HTML": 541
+  }
+ },
+ "react-saudigazette.com.sa": {
+  "pushedAt": "2026-09-07T11:14:20Z",
+  "bytes": {
+   "TypeScript": 123413,
+   "CSS": 28935,
+   "JavaScript": 5866,
+   "Makefile": 3165,
+   "HTML": 327
+  }
+ },
+ "Resize_Checker": {
+  "pushedAt": "2026-12-05T17:23:28Z",
+  "bytes": {
+   "HTML": 37747,
+   "TypeScript": 16510,
+   "CSS": 6351,
+   "JavaScript": 5261,
+   "SCSS": 4491,
+   "Makefile": 499
+  }
+ },
+ "Routiam-test": {
+  "pushedAt": "2023-12-06T00:12:20Z",
+  "bytes": {
+   "JavaScript": 3041,
+   "CSS": 1663,
+   "TypeScript": 1203,
+   "HTML": 361
+  }
+ },
+ "rust-start": {
+  "pushedAt": "2026-04-14T03:27:53Z",
+  "bytes": {
+   "Rust": 85896
+  }
+ },
+ "s3-storage": {
+  "pushedAt": "2026-12-02T10:02:38Z",
+  "bytes": {
+   "TypeScript": 496806,
+   "CSS": 23709,
+   "HTML": 10946,
+   "Makefile": 2526,
+   "Dockerfile": 679,
+   "JavaScript": 607
+  }
+ },
+ "ScrileTest": {
+  "pushedAt": "2023-06-28T12:37:04Z",
+  "bytes": {
+   "JavaScript": 2456,
+   "CSS": 2094,
+   "HTML": 926
+  }
+ },
+ "Social_pharmacy": {
+  "pushedAt": "2024-10-31T14:24:49Z",
+  "bytes": {
+   "JavaScript": 33095,
+   "Handlebars": 17474,
+   "CSS": 4670
+  }
+ },
+ "stars": {
+  "pushedAt": "2026-08-29T20:40:31Z",
+  "bytes": {
+   "HTML": 18887,
+   "CSS": 7238
+  }
+ },
+ "startPixiJs": {
+  "pushedAt": "2023-06-06T02:26:12Z",
+  "bytes": {
+   "JavaScript": 3583581,
+   "HTML": 2494
+  }
+ },
+ "telegram-my-id": {
+  "pushedAt": "2026-10-26T16:04:04Z",
+  "bytes": {
+   "Rust": 193232,
+   "Python": 29647,
+   "JavaScript": 2410,
+   "Inno Setup": 912,
+   "PowerShell": 482,
+   "Makefile": 365,
+   "Shell": 161
+  }
+ },
+ "test-tasks-geoserver": {
+  "pushedAt": "2024-08-04T12:40:52Z",
+  "bytes": {
+   "HTML": 10959,
+   "JavaScript": 3254,
+   "CSS": 1133
+  }
+ },
+ "TextAnalyzer": {
+  "pushedAt": "2026-08-29T20:41:07Z",
+  "bytes": {
+   "JavaScript": 60580,
+   "HTML": 60512,
+   "CSS": 52204
+  }
+ },
+ "TextAnalyzerArchive": {
+  "pushedAt": "2026-08-29T20:41:25Z",
+  "bytes": {
+   "JavaScript": 20153,
+   "HTML": 19739,
+   "CSS": 15266
+  }
+ },
+ "TextIPA": {
+  "pushedAt": "2026-10-22T14:51:31Z",
+  "bytes": {
+   "TypeScript": 270717,
+   "CSS": 53532,
+   "HTML": 899,
+   "Makefile": 418
+  }
+ },
+ "tic-tac-toe-random": {
+  "pushedAt": "2022-03-06T17:14:46Z",
+  "bytes": {
+   "JavaScript": 860
+  }
+ },
+ "TirScript-vue": {
+  "pushedAt": "2026-09-07T11:05:22Z",
+  "bytes": {
+   "Vue": 31014,
+   "CSS": 2559,
+   "TypeScript": 2438,
+   "HTML": 329
+  }
+ },
+ "weather-react": {
+  "pushedAt": "2023-02-25T00:22:53Z",
+  "bytes": {
+   "JavaScript": 27694,
+   "CSS": 3981,
+   "HTML": 648
+  }
+ },
+ "WhyNot-test": {
+  "pushedAt": "2023-10-07T21:49:18Z",
+  "bytes": {
+   "Vue": 9068,
+   "JavaScript": 8479,
+   "SCSS": 3007,
+   "CSS": 1413,
+   "HTML": 357
+  }
+ },
+ "Yandex-Workshop-Test": {
+  "pushedAt": "2023-10-07T21:36:13Z",
+  "bytes": {
+   "TypeScript": 4857,
+   "SCSS": 3380,
+   "JavaScript": 391,
+   "HTML": 366
+  }
+ }
+}

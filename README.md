@@ -281,9 +281,9 @@
 <!-- d9911-stats:start -->
 <h2 align="center">Mission control</h2>
 <p align="center">
-  <img src="stats/today.svg?v=2026-12-09T20%3A34%3A53.435Z" width="100%" alt="Mission log for d9911: 0-day streak, 16 commits in 30 days" />
-  <img src="stats/activity.svg?v=2026-12-09T20%3A34%3A53.435Z" width="100%" alt="Commits per day over the last 30 days" />
-  <img src="stats/languages.svg?v=2026-12-09T20%3A34%3A53.435Z" width="100%" alt="Primary languages of public repositories" />
+  <img src="stats/today.svg?v=2026-12-09T21%3A34%3A38.773Z" width="100%" alt="Mission log for d9911: 1-day streak, 20 commits in 30 days, 1898 commits in total" />
+  <img src="stats/activity.svg?v=2026-12-09T21%3A34%3A38.773Z" width="100%" alt="Commits per day over the last 30 days" />
+  <img src="stats/languages.svg?v=2026-12-09T21%3A34%3A38.773Z" width="100%" alt="Top languages by code bytes in public repositories" />
 </p>
 <!-- d9911-stats:end -->
 
