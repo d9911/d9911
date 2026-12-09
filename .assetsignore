@@ -14,3 +14,4 @@ src/sprite
 .github
 tools
 stats/refresh.json
+stats/language-cache.json

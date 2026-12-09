@@ -278,8 +278,6 @@
 
 </div>
 
-<hr />
-
 <!-- d9911-stats:start -->
 <h2 align="center">Mission control</h2>
 <p align="center">
@@ -289,6 +287,9 @@
 </p>
 <!-- d9911-stats:end -->
 
+<hr />
+
+<!-- Third-party stats cards: hidden while Mission control replaces them. Remove this comment wrapper to show them again.
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
     <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=d9911&amp;layout=compact&amp;langs_count=10&amp;theme=chartreuse-dark" alt="Most used languages for d9911" />
@@ -302,11 +303,11 @@
     <img src="https://streak-stats.demolab.com/?user=d9911&amp;theme=chartreuse-dark" alt="GitHub contribution streak for d9911" />
   </a>
 </p>
+-->
 
 <div class="statistic" align="center">
-  <img src="https://komarev.com/ghpvc/?username=denis991&style=flat-square&color=blue" width="110" height="20" alt="GitHub profile views" />
-
   <br />
   <a target="_blank" href="https://mynickname.com/d991"><img src="https://mynickname.com/forum6t0/d991.gif" width="350" height="19" alt="My Nickname badge" /></a>
   <br />
+  <img src="https://komarev.com/ghpvc/?username=denis991&style=flat-square&color=blue" width="110" height="20" alt="GitHub profile views" />
 </div>

@@ -52,7 +52,7 @@ jobs:
           GIT_COMMITTER_NAME: github-actions[bot]
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
         run: |
-          git add -- stats/today.svg stats/activity.svg stats/languages.svg stats/metrics.json stats/refresh.json README.md
+          git add -- stats/today.svg stats/activity.svg stats/languages.svg stats/metrics.json stats/refresh.json stats/language-cache.json README.md
           git commit -m "chore(stats): daily snapshot ${SNAPSHOT_DAY} [automated]"
           # If you pushed in the meantime, replay the snapshot on top (no force push).
           git pull --rebase origin "${DEFAULT_BRANCH}"
