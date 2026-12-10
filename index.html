@@ -4,9 +4,9 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 		<title data-i18n="page-title">Denis Gutsuliak — FullStack JavaScript Developer</title>
-		<link rel="stylesheet" href="./src/styles.css?v=20260826-2" />
+		<link rel="stylesheet" href="./src/styles.css?v=20261210-1" />
 		<script defer src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-		<script defer src="./src/script.js?v=20260826-2"></script>
+		<script defer src="./src/script.js?v=20261210-1"></script>
 		<link rel="icon" type="image/png" sizes="32x32" href="src/image/favicon-32x32.png" />
 		<link rel="icon" type="image/png" sizes="16x16" href="src/image/favicon-16x16.png" />
 		<link rel="apple-touch-icon" sizes="180x180" href="src/image/apple-touch-icon.png" />
@@ -95,7 +95,7 @@
 						"@type": "ItemList",
 						"@id": "https://d9911.org/#projects",
 						"name": "Web projects by Denis Gutsuliak",
-						"numberOfItems": 10,
+						"numberOfItems": 12,
 						"itemListElement": [
 							{ "@type": "ListItem", "position": 1, "url": "https://chameleon.d9911.org/", "name": "KeyChameleon" },
 							{ "@type": "ListItem", "position": 2, "url": "https://calculator-adaptation.d9911.org/", "name": "Calculator Adaptation" },
@@ -105,8 +105,10 @@
 							{ "@type": "ListItem", "position": 6, "url": "https://analyzer.d9911.org/", "name": "TextAnalyzer" },
 							{ "@type": "ListItem", "position": 7, "url": "https://colorflow.d9911.org/", "name": "ColorFlow" },
 							{ "@type": "ListItem", "position": 8, "url": "https://image64.d9911.org/", "name": "image64" },
-							{ "@type": "ListItem", "position": 9, "url": "https://text-analyzer-archive.d9911.org/", "name": "TextAnalyzer Archive" },
-							{ "@type": "ListItem", "position": 10, "url": "https://mark-mirror.d9911.org/", "name": "MarkMirror" }
+							{ "@type": "ListItem", "position": 9, "url": "https://mark-mirror.d9911.org/", "name": "MarkMirror" },
+							{ "@type": "ListItem", "position": 10, "url": "https://beaver.d9911.org/", "name": "Beaver Drop" },
+							{ "@type": "ListItem", "position": 11, "url": "https://partvault.d9911.org/", "name": "PartVault" },
+							{ "@type": "ListItem", "position": 12, "url": "https://d9911.github.io/FocusWord/", "name": "FocusWord" }
 						]
 					}
 				]
@@ -184,65 +186,78 @@
 				<header class="projects-section__header">
 					<p class="section-kicker" data-i18n="projects-kicker">Независимые веб-инструменты</p>
 					<h2 id="projects-title" data-i18n="projects-title">Мои проекты</h2>
-					<p data-i18n="projects-intro">Небольшие приложения, которые решают одну задачу и работают прямо в браузере.</p>
+					<p data-i18n="projects-intro">Браузерные инструменты на одну задачу и полноценные веб-сервисы с бэкендом.</p>
 				</header>
 				<div class="projects-grid">
-					<article class="project-card">
+					<article class="project-card" data-project-url="https://chameleon.d9911.org/">
 						<header><h3>KeyChameleon</h3><a href="https://chameleon.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть KeyChameleon в новой вкладке">↗</a></header>
 						<p data-i18n="project-key-chameleon">Перевод текста между QWERTY и ЙЦУКЕН с виртуальной клавиатурой.</p>
 						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр KeyChameleon" data-src="https://chameleon.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="KeyChameleon" data-project-url="https://chameleon.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
 					</article>
-					<article class="project-card">
+					<article class="project-card" data-project-url="https://calculator-adaptation.d9911.org/">
 						<header><h3>Calculator Adaptation</h3><a href="https://calculator-adaptation.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть Calculator Adaptation в новой вкладке">↗</a></header>
 						<p data-i18n="project-calculator">Калькулятор CSS calc() для адаптивного размера шрифта с графиком и сохранением значений.</p>
 						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр Calculator Adaptation" data-src="https://calculator-adaptation.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="Calculator Adaptation" data-project-url="https://calculator-adaptation.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
 					</article>
-					<article class="project-card">
+					<article class="project-card" data-project-url="https://dice.d9911.org/">
 						<header><h3>Dice</h3><a href="https://dice.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть Dice в новой вкладке">↗</a></header>
 						<p data-i18n="project-dice">Виртуальные игральные кости с анимацией и управлением встряхиванием телефона.</p>
 						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр Dice" data-src="https://dice.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="Dice" data-project-url="https://dice.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
 					</article>
-					<article class="project-card">
+					<article class="project-card" data-project-url="https://icon.d9911.org/">
 						<header><h3>IconForge</h3><a href="https://icon.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть IconForge в новой вкладке">↗</a></header>
 						<p data-i18n="project-icon-forge">Генератор favicon и PWA-иконок разных размеров из одного изображения.</p>
 						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр IconForge" data-src="https://icon.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="IconForge" data-project-url="https://icon.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
 					</article>
-					<article class="project-card">
+					<article class="project-card" data-project-url="https://stars.d9911.org/">
 						<header><h3>Stars</h3><a href="https://stars.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть Stars в новой вкладке">↗</a></header>
 						<p data-i18n="project-stars">Доступный интерфейс выбора оценки от одной до пяти звёзд.</p>
 						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр Stars" data-src="https://stars.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="Stars" data-project-url="https://stars.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
 					</article>
-					<article class="project-card">
+					<article class="project-card" data-project-url="https://analyzer.d9911.org/">
 						<header><h3>TextAnalyzer</h3><a href="https://analyzer.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть TextAnalyzer в новой вкладке">↗</a></header>
 						<p data-i18n="project-text-analyzer">Анализ символов, слов, строк и предложений с визуальной статистикой.</p>
 						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр TextAnalyzer" data-src="https://analyzer.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="TextAnalyzer" data-project-url="https://analyzer.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
 					</article>
-					<article class="project-card">
+					<article class="project-card" data-project-url="https://colorflow.d9911.org/">
 						<header><h3>ColorFlow</h3><a href="https://colorflow.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть ColorFlow в новой вкладке">↗</a></header>
 						<p data-i18n="project-color-flow">Конвертер HEX, RGB, HSL и CMYK с интерактивной палитрой.</p>
 						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр ColorFlow" data-src="https://colorflow.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="ColorFlow" data-project-url="https://colorflow.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
 					</article>
-					<article class="project-card">
+					<article class="project-card" data-project-url="https://image64.d9911.org/">
 						<header><h3>image64</h3><a href="https://image64.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть image64 в новой вкладке">↗</a></header>
 						<p data-i18n="project-image64">Локальное преобразование изображений в Base64 и Data URL.</p>
 						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр image64" data-src="https://image64.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="image64" data-project-url="https://image64.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
 					</article>
-					<article class="project-card">
-						<header><h3>TextAnalyzer Archive</h3><a href="https://text-analyzer-archive.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть TextAnalyzer Archive в новой вкладке">↗</a></header>
-						<p data-i18n="project-text-analyzer-archive">Лёгкая архивная версия анализатора для подсчёта слов и символов.</p>
-						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр TextAnalyzer Archive" data-src="https://text-analyzer-archive.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="TextAnalyzer Archive" data-project-url="https://text-analyzer-archive.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
-					</article>
-					<article class="project-card">
+					<article class="project-card" data-project-url="https://mark-mirror.d9911.org/">
 						<header><h3>MarkMirror</h3><a href="https://mark-mirror.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть MarkMirror в новой вкладке">↗</a></header>
 						<p data-i18n="project-mark-mirror">Markdown-редактор с безопасным живым предпросмотром и синхронной прокруткой.</p>
 						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><iframe title="Предпросмотр MarkMirror" data-src="https://mark-mirror.d9911.org/" loading="lazy"></iframe><button type="button" data-project-dialog data-project-name="MarkMirror" data-project-url="https://mark-mirror.d9911.org/" data-i18n="open-large">Открыть крупнее</button></div></details>
+					</article>
+					<article class="project-card" data-project-url="https://beaver.d9911.org/">
+						<header><h3>Beaver Drop</h3><a href="https://beaver.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть Beaver Drop в новой вкладке">↗</a></header>
+						<p data-i18n="project-beaver-drop">Зашифрованная передача файлов из браузера в браузер: WebRTC или HTTPS-ретранслятор без записи на диск.</p>
+						<ul class="project-tags" aria-label="Технологии"><li>Node.js</li><li>WebRTC</li><li>AES-GCM</li><li>Web Crypto</li></ul>
+						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><img class="project-preview__image" src="src/image/projects/beaver-drop.png" alt="Beaver Drop: полученный файл и кнопка повторного скачивания" width="1280" height="720" loading="lazy" decoding="async" /><a class="project-preview__link" href="https://beaver.d9911.org/" target="_blank" rel="noopener" data-i18n="open-app">Открыть приложение</a></div></details>
+					</article>
+					<article class="project-card" data-project-url="https://partvault.d9911.org/">
+						<header><h3>PartVault</h3><a href="https://partvault.d9911.org/" target="_blank" rel="noopener" aria-label="Открыть PartVault в новой вкладке">↗</a></header>
+						<p data-i18n="project-partvault">Каталог автозапчастей с фотоархивом, поиском, ролями доступа и Rust-бэкендом.</p>
+						<ul class="project-tags" aria-label="Технологии"><li>Rust · Axum</li><li>SQLite</li><li>Next.js</li><li>TypeScript</li></ul>
+						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><img class="project-preview__image" src="src/image/projects/partvault.png" alt="PartVault: каталог запчастей с фильтрами и карточкой детали" width="1280" height="720" loading="lazy" decoding="async" /><a class="project-preview__link" href="https://partvault.d9911.org/" target="_blank" rel="noopener" data-i18n="open-app">Открыть приложение</a></div></details>
+					</article>
+					<article class="project-card" data-project-url="https://d9911.github.io/FocusWord/" data-project-check="cors">
+						<header><h3>FocusWord</h3><a href="https://d9911.github.io/FocusWord/" target="_blank" rel="noopener" aria-label="Открыть FocusWord в новой вкладке">↗</a></header>
+						<p data-i18n="project-focusword">Ридер «по одному слову» с фокусной буквой, настройкой темпа и офлайн-режимом PWA.</p>
+						<ul class="project-tags" aria-label="Технологии"><li>TypeScript</li><li>Vite</li><li>PWA</li><li>GitHub Pages</li></ul>
+						<details class="project-preview" data-project-preview><summary data-i18n="preview-toggle">Показать предпросмотр</summary><div class="project-preview__body"><img class="project-preview__image" src="src/image/projects/focusword.jpg" alt="FocusWord: ридер с выделенной фокусной буквой" width="1269" height="2320" loading="lazy" decoding="async" /><a class="project-preview__link" href="https://d9911.github.io/FocusWord/" target="_blank" rel="noopener" data-i18n="open-app">Открыть приложение</a></div></details>
 					</article>
 				</div>
 			</section>
 		</main>
 
 		<footer id="contacts" class="site-footer">
-			<p><strong>d9911</strong> · <span data-i18n="footer-text">Независимые веб-приложения и инструменты.</span></p>
+			<p><strong>d9911</strong> · <span data-i18n="footer-text">Независимые веб-приложения и инструменты.</span> · <a href="https://simafri.com/" rel="sponsored">Hosted by Simafri</a></p>
 			<nav aria-label="Контакты"><a href="https://github.com/d9911">GitHub</a><a href="https://t.me/d9911">Telegram</a><a href="mailto:d.99113@gmail.com">Email</a></nav>
 		</footer>
 

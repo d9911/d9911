@@ -1292,3 +1292,53 @@ html.motion-ready .reveal-item.is-visible {
 		transform: none;
 	}
 }
+
+/* Project tags, static previews and hidden unreachable projects */
+.project-card[hidden] {
+	display: none;
+}
+
+.project-tags {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.project-tags li {
+	padding: 0.2rem 0.55rem;
+	border: 1px solid var(--border);
+	border-radius: 999px;
+	color: var(--text-secondary);
+	font-size: 0.72rem;
+	font-weight: 700;
+}
+
+.project-preview__image {
+	box-sizing: border-box;
+	display: block;
+	width: 100%;
+	height: 260px;
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	object-fit: cover;
+	object-position: top center;
+	background: var(--bg-primary);
+}
+
+.project-preview__link {
+	display: grid;
+	place-items: center;
+	min-height: 40px;
+	border: 1px solid color-mix(in srgb, var(--primary) 55%, var(--border));
+	border-radius: 10px;
+	background: color-mix(in srgb, var(--primary) 13%, transparent);
+	color: var(--text-primary);
+	font-size: 0.82rem;
+	font-weight: 800;
+	text-decoration: none;
+}

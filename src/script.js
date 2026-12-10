@@ -56,7 +56,8 @@ document.addEventListener('DOMContentLoaded', () => {
 				'nav-about': 'Обо мне', 'nav-skills': 'Навыки', 'nav-learning': 'В процессе', 'nav-projects': 'Мои проекты', 'nav-contacts': 'Контакты',
 				'menu-title': 'Навигация', 'theme-label': 'Сменить тему', 'projects-kicker': 'Независимые веб-инструменты', 'projects-title': 'Мои проекты',
 				'reading-progress-label': 'Прогресс чтения страницы',
-				'projects-intro': 'Небольшие приложения, которые решают одну задачу и работают прямо в браузере.',
+				'projects-intro': 'Браузерные инструменты на одну задачу и полноценные веб-сервисы с бэкендом.',
+				'open-app': 'Открыть приложение',
 				'preview-toggle': 'Показать предпросмотр', 'open-large': 'Открыть крупнее', 'footer-text': 'Независимые веб-приложения и инструменты.',
 				'project-calculator': 'Калькулятор CSS calc() для адаптивного размера шрифта с графиком и сохранением значений.',
 				'project-color-flow': 'Конвертер HEX, RGB, HSL и CMYK с интерактивной палитрой.',
@@ -65,9 +66,11 @@ document.addEventListener('DOMContentLoaded', () => {
 				'project-key-chameleon': 'Перевод текста между QWERTY и ЙЦУКЕН с виртуальной клавиатурой.',
 				'project-mark-mirror': 'Markdown-редактор с безопасным живым предпросмотром и синхронной прокруткой.',
 				'project-text-analyzer': 'Анализ символов, слов, строк и предложений с визуальной статистикой.',
-				'project-text-analyzer-archive': 'Лёгкая архивная версия анализатора для подсчёта слов и символов.',
 				'project-image64': 'Локальное преобразование изображений в Base64 и Data URL.',
 				'project-stars': 'Доступный интерфейс выбора оценки от одной до пяти звёзд.',
+				'project-beaver-drop': 'Зашифрованная передача файлов из браузера в браузер: WebRTC или HTTPS-ретранслятор без записи на диск.',
+				'project-partvault': 'Каталог автозапчастей с фотоархивом, поиском, ролями доступа и Rust-бэкендом.',
+				'project-focusword': 'Ридер «по одному слову» с фокусной буквой, настройкой темпа и офлайн-режимом PWA.',
 			}
 		},
 		es: {
@@ -82,7 +85,8 @@ document.addEventListener('DOMContentLoaded', () => {
 				'nav-about': 'Sobre mí', 'nav-skills': 'Habilidades', 'nav-learning': 'En proceso', 'nav-projects': 'Mis proyectos', 'nav-contacts': 'Contactos',
 				'menu-title': 'Navegación', 'theme-label': 'Cambiar tema', 'projects-kicker': 'Herramientas web independientes', 'projects-title': 'Mis proyectos',
 				'reading-progress-label': 'Progreso de lectura de la página',
-				'projects-intro': 'Pequeñas aplicaciones que resuelven una tarea y funcionan directamente en el navegador.',
+				'projects-intro': 'Herramientas de navegador para una tarea y servicios web completos con backend.',
+				'open-app': 'Abrir la aplicación',
 				'preview-toggle': 'Mostrar vista previa', 'open-large': 'Abrir ampliado', 'footer-text': 'Aplicaciones y herramientas web independientes.',
 				'project-calculator': 'Calculadora CSS calc() para tipografía adaptable con gráfico y valores guardados.',
 				'project-color-flow': 'Conversor HEX, RGB, HSL y CMYK con paleta interactiva.',
@@ -91,9 +95,11 @@ document.addEventListener('DOMContentLoaded', () => {
 				'project-key-chameleon': 'Conversión de texto entre QWERTY y ЙЦУКЕН con teclado virtual.',
 				'project-mark-mirror': 'Editor Markdown con vista previa segura y desplazamiento sincronizado.',
 				'project-text-analyzer': 'Análisis de caracteres, palabras, líneas y frases con estadísticas visuales.',
-				'project-text-analyzer-archive': 'Versión ligera archivada para contar palabras y caracteres.',
 				'project-image64': 'Conversión local de imágenes a Base64 y Data URL.',
 				'project-stars': 'Interfaz accesible para seleccionar una valoración de una a cinco estrellas.',
+				'project-beaver-drop': 'Transferencia cifrada de archivos entre navegadores: WebRTC o relé HTTPS sin escribir en disco.',
+				'project-partvault': 'Catálogo de recambios con archivo de fotos, búsqueda, roles de acceso y backend en Rust.',
+				'project-focusword': 'Lector palabra a palabra con letra de enfoque, ritmo ajustable y modo sin conexión PWA.',
 			}
 		},
 		en: {
@@ -108,7 +114,8 @@ document.addEventListener('DOMContentLoaded', () => {
 				'nav-about': 'About', 'nav-skills': 'Skills', 'nav-learning': 'In progress', 'nav-projects': 'My projects', 'nav-contacts': 'Contacts',
 				'menu-title': 'Navigation', 'theme-label': 'Switch theme', 'projects-kicker': 'Independent web tools', 'projects-title': 'My projects',
 				'reading-progress-label': 'Page reading progress',
-				'projects-intro': 'Small applications that solve one task and run directly in the browser.',
+				'projects-intro': 'Single-purpose browser tools and full web services with a backend.',
+				'open-app': 'Open the app',
 				'preview-toggle': 'Show preview', 'open-large': 'Open larger', 'footer-text': 'Independent web applications and tools.',
 				'project-calculator': 'A CSS calc() calculator for responsive font sizing with a chart and saved values.',
 				'project-color-flow': 'A HEX, RGB, HSL, and CMYK converter with an interactive palette.',
@@ -117,9 +124,11 @@ document.addEventListener('DOMContentLoaded', () => {
 				'project-key-chameleon': 'QWERTY and ЙЦУКЕН text conversion with a virtual keyboard.',
 				'project-mark-mirror': 'A Markdown editor with secure live preview and synchronized scrolling.',
 				'project-text-analyzer': 'Character, word, line, and sentence analysis with visual statistics.',
-				'project-text-analyzer-archive': 'A lightweight archived analyzer for counting words and characters.',
 				'project-image64': 'Local image conversion to Base64 and Data URL.',
 				'project-stars': 'An accessible interface for selecting a one-to-five-star rating.',
+				'project-beaver-drop': 'Encrypted browser-to-browser file transfer over WebRTC or an HTTPS relay that never writes to disk.',
+				'project-partvault': 'An auto parts catalog with a photo archive, search, access roles and a Rust backend.',
+				'project-focusword': 'A word-by-word reader with a focal letter, adjustable pace and PWA offline mode.',
 			}
 		}
 	};
@@ -137,14 +146,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
 	function detectLanguage() {
 		// Returns the preferred language code
+		// An explicit ?lang= link wins over the saved choice (and replaces it).
+		const queryLang = getLangFromQuery();
+		if (queryLang) return queryLang;
 		const savedLang = localStorage.getItem('language');
 		if (savedLang && languageMap[savedLang]) return savedLang;
-		// Если нет в localStorage, определяем и сохраняем
-		const queryLang = getLangFromQuery();
-		if (queryLang) {
-			localStorage.setItem('language', queryLang);
-			return queryLang;
-		}
 		const browserLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
 		const shortLang = browserLang.split('-')[0];
 		const ruLangs = ['ru', 'uk', 'be', 'kk', 'ky', 'uz', 'ab', 'mo', 'tg', 'tk'];
@@ -406,6 +412,39 @@ document.addEventListener('DOMContentLoaded', () => {
 				tiltFrame = 0;
 				card.style.removeProperty('--card-rotate-x');
 				card.style.removeProperty('--card-rotate-y');
+			});
+		});
+	}
+
+	// --- Hide projects whose site does not respond ---
+	// no-cors fetch rejects only on DNS, connection or TLS failure; any HTTP answer counts as available.
+	// If every check fails (visitor offline, blocked network), keep the full list instead of an empty section.
+	const projectCards = [...document.querySelectorAll('.project-card[data-project-url]')];
+	const isProjectReachable = async (url, strict) => {
+		const controller = new AbortController();
+		const timer = window.setTimeout(() => controller.abort(), 10000);
+		try {
+			if (strict) {
+				// GitHub Pages sends CORS headers only with real pages, so a 404 fails here as well.
+				const response = await fetch(url, { mode: 'cors', cache: 'no-store', credentials: 'omit', signal: controller.signal });
+				return response.ok;
+			}
+			await fetch(url, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', signal: controller.signal });
+			return true;
+		} catch {
+			return false;
+		} finally {
+			window.clearTimeout(timer);
+		}
+	};
+	if (projectCards.length && navigator.onLine !== false && 'fetch' in window) {
+		Promise.all(projectCards.map((card) => isProjectReachable(card.dataset.projectUrl, card.dataset.projectCheck === 'cors'))).then((results) => {
+			if (!results.some(Boolean)) return;
+			results.forEach((ok, index) => {
+				if (ok) return;
+				const card = projectCards[index];
+				card.querySelector('details[open]')?.removeAttribute('open');
+				card.hidden = true;
 			});
 		});
 	}
