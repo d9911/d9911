@@ -93,14 +93,6 @@
    "CSS": 23
   }
  },
- "Calculator-adaptation": {
-  "pushedAt": "2026-08-29T20:40:38Z",
-  "bytes": {
-   "CSS": 12307,
-   "JavaScript": 11175,
-   "HTML": 7458
-  }
- },
  "chopsticks": {
   "pushedAt": "2023-06-27T19:51:12Z",
   "bytes": {
@@ -118,14 +110,6 @@
    "HTML": 2014
   }
  },
- "ColorFlow": {
-  "pushedAt": "2026-08-29T20:40:42Z",
-  "bytes": {
-   "JavaScript": 70687,
-   "CSS": 12786,
-   "HTML": 9659
-  }
- },
  "CRMDataWarehouse": {
   "pushedAt": "2026-07-02T22:23:59Z",
   "bytes": {
@@ -140,29 +124,21 @@
   }
  },
  "d9911": {
-  "pushedAt": "2026-12-09T21:34:53Z",
+  "pushedAt": "2026-12-10T23:54:48Z",
   "bytes": {
-   "JavaScript": 59955,
-   "CSS": 31282,
-   "HTML": 29013,
+   "JavaScript": 62357,
+   "HTML": 32409,
+   "CSS": 32293,
    "Shell": 1206
   }
  },
  "Dice": {
-  "pushedAt": "2026-08-29T20:40:48Z",
+  "pushedAt": "2026-12-10T23:54:03Z",
   "bytes": {
-   "JavaScript": 20677,
-   "CSS": 14365,
-   "HTML": 7415,
+   "JavaScript": 20696,
+   "CSS": 14647,
+   "HTML": 7413,
    "Makefile": 356
-  }
- },
- "DigitRoller": {
-  "pushedAt": "2026-08-29T20:40:49Z",
-  "bytes": {
-   "JavaScript": 16334,
-   "CSS": 13103,
-   "HTML": 6909
   }
  },
  "dverifalko": {
@@ -171,16 +147,6 @@
    "HTML": 634512,
    "JavaScript": 10191,
    "CSS": 4773
-  }
- },
- "FocusWord": {
-  "pushedAt": "2026-10-21T07:36:26Z",
-  "bytes": {
-   "TypeScript": 33318,
-   "JavaScript": 27652,
-   "CSS": 14714,
-   "HTML": 12791,
-   "Makefile": 863
   }
  },
  "gamakay-tk75he-macos-rgb": {
@@ -210,40 +176,10 @@
    "Makefile": 9182
   }
  },
- "IconForge": {
-  "pushedAt": "2026-08-29T20:40:52Z",
-  "bytes": {
-   "JavaScript": 61935,
-   "HTML": 33136,
-   "CSS": 24582
-  }
- },
- "image64": {
-  "pushedAt": "2026-08-29T20:40:25Z",
-  "bytes": {
-   "CSS": 14343,
-   "JavaScript": 10790,
-   "HTML": 6833
-  }
- },
  "insurance-online-test": {
   "pushedAt": "2023-06-28T09:56:50Z",
   "bytes": {
    "PHP": 5527
-  }
- },
- "introductory-jinja": {
-  "pushedAt": "2026-10-28T23:36:02Z",
-  "bytes": {
-   "Python": 108770,
-   "CSS": 65580,
-   "HTML": 43388,
-   "Mermaid": 36743,
-   "JavaScript": 16562,
-   "Makefile": 14692,
-   "Shell": 1445,
-   "Dockerfile": 1001,
-   "Mako": 494
   }
  },
  "InvoiceGuard": {
@@ -317,14 +253,6 @@
    "CSS": 20554
   }
  },
- "MarkMirror": {
-  "pushedAt": "2026-08-29T20:41:06Z",
-  "bytes": {
-   "JavaScript": 245184,
-   "CSS": 46390,
-   "HTML": 35258
-  }
- },
  "nest-rmq-telegram": {
   "pushedAt": "2026-05-27T21:09:17Z",
   "bytes": {
@@ -355,7 +283,7 @@
   }
  },
  "obf-minify-build": {
-  "pushedAt": "2026-12-09T03:05:30Z",
+  "pushedAt": "2026-12-10T23:55:27Z",
   "bytes": {
    "JavaScript": 102684,
    "HTML": 7214,
@@ -439,17 +367,6 @@
    "HTML": 327
   }
  },
- "Resize_Checker": {
-  "pushedAt": "2026-12-10T07:46:50Z",
-  "bytes": {
-   "HTML": 37747,
-   "TypeScript": 16510,
-   "CSS": 6351,
-   "JavaScript": 5261,
-   "SCSS": 4491,
-   "Makefile": 499
-  }
- },
  "Routiam-test": {
   "pushedAt": "2023-12-06T00:12:20Z",
   "bytes": {
@@ -463,17 +380,6 @@
   "pushedAt": "2026-04-14T03:27:53Z",
   "bytes": {
    "Rust": 85896
-  }
- },
- "s3-storage": {
-  "pushedAt": "2026-12-02T10:02:38Z",
-  "bytes": {
-   "TypeScript": 496806,
-   "CSS": 23709,
-   "HTML": 10946,
-   "Makefile": 2526,
-   "Dockerfile": 679,
-   "JavaScript": 607
   }
  },
  "ScrileTest": {
@@ -490,13 +396,6 @@
    "JavaScript": 33095,
    "Handlebars": 17474,
    "CSS": 4670
-  }
- },
- "stars": {
-  "pushedAt": "2026-08-29T20:40:31Z",
-  "bytes": {
-   "HTML": 18887,
-   "CSS": 7238
   }
  },
  "startPixiJs": {
@@ -524,14 +423,6 @@
    "HTML": 10959,
    "JavaScript": 3254,
    "CSS": 1133
-  }
- },
- "TextAnalyzer": {
-  "pushedAt": "2026-08-29T20:41:07Z",
-  "bytes": {
-   "JavaScript": 60580,
-   "HTML": 60512,
-   "CSS": 52204
   }
  },
  "TextAnalyzerArchive": {

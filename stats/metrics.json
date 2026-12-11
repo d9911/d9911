@@ -1,47 +1,47 @@
 {
   "schemaVersion": 2,
   "login": "d9911",
-  "observedAt": "2026-12-10T11:21:17.453Z",
+  "observedAt": "2026-12-11T04:31:53.454Z",
   "window": {
-    "since": "2026-11-11T00:00:00.000Z",
-    "until": "2026-12-10T11:21:17.453Z",
+    "since": "2026-11-12T00:00:00.000Z",
+    "until": "2026-12-11T04:31:53.454Z",
     "timezone": "UTC",
     "days": 30
   },
   "scope": "Commits authored by this account in public repositories found by GitHub commit search (default branches; includes automated daily snapshots). Languages: GitHub Linguist bytes of owned public non-fork repositories.",
   "totals": {
-    "repositories": 70,
+    "repositories": 58,
     "forks": 4,
     "stars": 19,
-    "commitsAllTime": 1899,
-    "commits30d": 21,
-    "activeDays30d": 6,
-    "streakDays": 1
+    "commitsAllTime": 1763,
+    "commits30d": 19,
+    "activeDays30d": 4,
+    "streakDays": 2
   },
   "latestCommit": {
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "repository": "d9911/d9911"
   },
   "languages": {
-    "JavaScript": 5165543,
-    "CSS": 581478,
-    "HTML": 2449457,
-    "TypeScript": 2269579,
-    "SCSS": 145533,
-    "Makefile": 117146,
+    "JavaScript": 4641197,
+    "CSS": 289464,
+    "HTML": 2169327,
+    "TypeScript": 1722945,
+    "SCSS": 141042,
+    "Makefile": 98566,
     "PowerShell": 69402,
     "C#": 29667,
     "Batchfile": 4758,
-    "Shell": 60994,
-    "Python": 511483,
-    "Dockerfile": 18786,
-    "Mako": 1087,
+    "Shell": 59549,
+    "Python": 402713,
+    "Dockerfile": 17106,
+    "Mako": 593,
     "Vue": 91932,
     "PHP": 136353,
     "Blade": 27573,
     "Pug": 8601,
     "PLpgSQL": 13194,
-    "Mermaid": 38226,
+    "Mermaid": 1483,
     "Swift": 6810,
     "Java": 29914,
     "Rust": 623756,
@@ -49,10 +49,6 @@
     "Handlebars": 17474
   },
   "daily": [
-    {
-      "day": "2026-11-11",
-      "commits": 3
-    },
     {
       "day": "2026-11-12",
       "commits": 0
@@ -63,7 +59,7 @@
     },
     {
       "day": "2026-11-14",
-      "commits": 2
+      "commits": 0
     },
     {
       "day": "2026-11-15",
@@ -135,7 +131,7 @@
     },
     {
       "day": "2026-12-02",
-      "commits": 1
+      "commits": 0
     },
     {
       "day": "2026-12-03",
@@ -167,12 +163,16 @@
     },
     {
       "day": "2026-12-10",
+      "commits": 4
+    },
+    {
+      "day": "2026-12-11",
       "commits": 0
     }
   ],
   "sources": [
     "https://api.github.com/users/d9911/repos?type=owner&sort=full_name&per_page=100",
-    "https://api.github.com/search/commits?q=author%3Ad9911%20author-date%3A%3E%3D2026-11-11&sort=author-date&order=desc&per_page=100",
+    "https://api.github.com/search/commits?q=author%3Ad9911%20author-date%3A%3E%3D2026-11-12&sort=author-date&order=desc&per_page=100",
     "https://api.github.com/search/commits?q=author%3Ad9911&sort=author-date&order=desc&per_page=1",
     "https://api.github.com/repos/{owner}/{repo}/languages"
   ]
