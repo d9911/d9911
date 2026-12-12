@@ -93,6 +93,14 @@
    "CSS": 23
   }
  },
+ "Calculator-adaptation": {
+  "pushedAt": "2026-12-11T23:34:18Z",
+  "bytes": {
+   "CSS": 12589,
+   "JavaScript": 11807,
+   "HTML": 7457
+  }
+ },
  "chopsticks": {
   "pushedAt": "2023-06-27T19:51:12Z",
   "bytes": {
@@ -110,6 +118,14 @@
    "HTML": 2014
   }
  },
+ "ColorFlow": {
+  "pushedAt": "2026-12-11T23:34:50Z",
+  "bytes": {
+   "JavaScript": 71168,
+   "CSS": 13068,
+   "HTML": 9652
+  }
+ },
  "CRMDataWarehouse": {
   "pushedAt": "2026-07-02T22:23:59Z",
   "bytes": {
@@ -124,7 +140,7 @@
   }
  },
  "d9911": {
-  "pushedAt": "2026-12-10T23:54:48Z",
+  "pushedAt": "2026-12-11T22:56:53Z",
   "bytes": {
    "JavaScript": 62357,
    "HTML": 32409,
@@ -133,12 +149,20 @@
   }
  },
  "Dice": {
-  "pushedAt": "2026-12-10T23:54:03Z",
+  "pushedAt": "2026-12-11T23:33:45Z",
   "bytes": {
    "JavaScript": 20696,
    "CSS": 14647,
    "HTML": 7413,
    "Makefile": 356
+  }
+ },
+ "DigitRoller": {
+  "pushedAt": "2026-12-11T23:32:56Z",
+  "bytes": {
+   "JavaScript": 16334,
+   "CSS": 13103,
+   "HTML": 6909
   }
  },
  "dverifalko": {
@@ -147,6 +171,24 @@
    "HTML": 634512,
    "JavaScript": 10191,
    "CSS": 4773
+  }
+ },
+ "FocusWord": {
+  "pushedAt": "2026-12-11T23:11:24Z",
+  "bytes": {
+   "TypeScript": 33318,
+   "JavaScript": 27703,
+   "CSS": 14714,
+   "HTML": 12791,
+   "Makefile": 863
+  }
+ },
+ "fridge-products": {
+  "pushedAt": "2023-02-25T00:47:58Z",
+  "bytes": {
+   "JavaScript": 27174,
+   "Handlebars": 7170,
+   "CSS": 29
   }
  },
  "gamakay-tk75he-macos-rgb": {
@@ -176,10 +218,56 @@
    "Makefile": 9182
   }
  },
+ "gulp-assembly": {
+  "pushedAt": "2026-12-11T23:45:06Z",
+  "bytes": {
+   "JavaScript": 24294,
+   "SCSS": 7026,
+   "Pug": 2898
+  }
+ },
+ "i18n-layout-template": {
+  "pushedAt": "2026-08-29T20:40:23Z",
+  "bytes": {
+   "CSS": 112932,
+   "JavaScript": 84896,
+   "HTML": 19474
+  }
+ },
+ "IconForge": {
+  "pushedAt": "2026-12-11T23:31:56Z",
+  "bytes": {
+   "JavaScript": 62186,
+   "HTML": 32951,
+   "CSS": 25806
+  }
+ },
+ "image64": {
+  "pushedAt": "2026-12-11T23:17:54Z",
+  "bytes": {
+   "CSS": 14625,
+   "JavaScript": 10773,
+   "HTML": 6838
+  }
+ },
  "insurance-online-test": {
   "pushedAt": "2023-06-28T09:56:50Z",
   "bytes": {
    "PHP": 5527
+  }
+ },
+ "introductory-jinja": {
+  "pushedAt": "2026-12-11T23:10:18Z",
+  "bytes": {
+   "Python": 108770,
+   "CSS": 65580,
+   "HTML": 43388,
+   "Mermaid": 36743,
+   "JavaScript": 16562,
+   "Makefile": 14692,
+   "Shell": 1445,
+   "Dockerfile": 1001,
+   "Mako": 494
   }
  },
  "InvoiceGuard": {
@@ -190,6 +278,14 @@
    "CSS": 1331,
    "Dockerfile": 1081,
    "JavaScript": 1049
+  }
+ },
+ "KeyChameleon": {
+  "pushedAt": "2026-08-27T23:31:18Z",
+  "bytes": {
+   "JavaScript": 149737,
+   "HTML": 106633,
+   "CSS": 91885
   }
  },
  "KeyScribe": {
@@ -253,6 +349,14 @@
    "CSS": 20554
   }
  },
+ "MarkMirror": {
+  "pushedAt": "2026-12-11T23:30:50Z",
+  "bytes": {
+   "JavaScript": 249710,
+   "CSS": 46390,
+   "HTML": 34818
+  }
+ },
  "nest-rmq-telegram": {
   "pushedAt": "2026-05-27T21:09:17Z",
   "bytes": {
@@ -261,6 +365,14 @@
    "Dockerfile": 3214,
    "CSS": 2233,
    "HTML": 311
+  }
+ },
+ "note-react": {
+  "pushedAt": "2026-12-11T23:38:34Z",
+  "bytes": {
+   "JavaScript": 24440,
+   "CSS": 4447,
+   "HTML": 647
   }
  },
  "notification-preferences": {
@@ -283,7 +395,7 @@
   }
  },
  "obf-minify-build": {
-  "pushedAt": "2026-12-10T23:55:27Z",
+  "pushedAt": "2026-12-11T23:15:17Z",
   "bytes": {
    "JavaScript": 102684,
    "HTML": 7214,
@@ -367,6 +479,17 @@
    "HTML": 327
   }
  },
+ "Resize_Checker": {
+  "pushedAt": "2026-12-11T23:21:06Z",
+  "bytes": {
+   "HTML": 37747,
+   "TypeScript": 16510,
+   "CSS": 6351,
+   "JavaScript": 5261,
+   "SCSS": 4491,
+   "Makefile": 499
+  }
+ },
  "Routiam-test": {
   "pushedAt": "2023-12-06T00:12:20Z",
   "bytes": {
@@ -380,6 +503,17 @@
   "pushedAt": "2026-04-14T03:27:53Z",
   "bytes": {
    "Rust": 85896
+  }
+ },
+ "s3-storage": {
+  "pushedAt": "2026-12-11T23:14:02Z",
+  "bytes": {
+   "TypeScript": 496806,
+   "CSS": 23709,
+   "HTML": 10946,
+   "Makefile": 2526,
+   "Dockerfile": 679,
+   "JavaScript": 607
   }
  },
  "ScrileTest": {
@@ -396,6 +530,13 @@
    "JavaScript": 33095,
    "Handlebars": 17474,
    "CSS": 4670
+  }
+ },
+ "stars": {
+  "pushedAt": "2026-12-11T23:12:06Z",
+  "bytes": {
+   "HTML": 18917,
+   "CSS": 7520
   }
  },
  "startPixiJs": {
@@ -423,6 +564,14 @@
    "HTML": 10959,
    "JavaScript": 3254,
    "CSS": 1133
+  }
+ },
+ "TextAnalyzer": {
+  "pushedAt": "2026-12-11T23:20:10Z",
+  "bytes": {
+   "JavaScript": 60564,
+   "HTML": 60530,
+   "CSS": 52486
   }
  },
  "TextAnalyzerArchive": {
