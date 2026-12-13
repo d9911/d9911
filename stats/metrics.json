@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "login": "d9911",
-  "observedAt": "2026-12-12T01:38:42.900Z",
+  "observedAt": "2026-12-13T00:15:25.873Z",
   "window": {
-    "since": "2026-11-13T00:00:00.000Z",
-    "until": "2026-12-12T01:38:42.900Z",
+    "since": "2026-11-14T00:00:00.000Z",
+    "until": "2026-12-13T00:15:25.873Z",
     "timezone": "UTC",
     "days": 30
   },
@@ -13,22 +13,22 @@
     "repositories": 75,
     "forks": 4,
     "stars": 19,
-    "commitsAllTime": 1925,
-    "commits30d": 31,
-    "activeDays30d": 7,
-    "streakDays": 3
+    "commitsAllTime": 1932,
+    "commits30d": 38,
+    "activeDays30d": 8,
+    "streakDays": 4
   },
   "latestCommit": {
-    "day": "2026-12-11",
-    "repository": "d9911/gulp-assembly"
+    "day": "2026-12-12",
+    "repository": "d9911/note-react"
   },
   "languages": {
-    "JavaScript": 5484413,
+    "JavaScript": 5474177,
     "CSS": 794698,
     "HTML": 2579025,
     "TypeScript": 2269579,
-    "SCSS": 152559,
-    "Makefile": 117146,
+    "SCSS": 150084,
+    "Makefile": 118101,
     "PowerShell": 69402,
     "C#": 29667,
     "Batchfile": 4758,
@@ -37,9 +37,9 @@
     "Dockerfile": 18786,
     "Mako": 1087,
     "Vue": 91932,
-    "PHP": 136353,
+    "PHP": 136555,
     "Blade": 27573,
-    "Pug": 11499,
+    "Pug": 10887,
     "PLpgSQL": 13194,
     "Mermaid": 38226,
     "Handlebars": 24644,
@@ -49,10 +49,6 @@
     "Inno Setup": 2736
   },
   "daily": [
-    {
-      "day": "2026-11-13",
-      "commits": 0
-    },
     {
       "day": "2026-11-14",
       "commits": 2
@@ -167,12 +163,16 @@
     },
     {
       "day": "2026-12-12",
+      "commits": 7
+    },
+    {
+      "day": "2026-12-13",
       "commits": 0
     }
   ],
   "sources": [
     "https://api.github.com/users/d9911/repos?type=owner&sort=full_name&per_page=100",
-    "https://api.github.com/search/commits?q=author%3Ad9911%20author-date%3A%3E%3D2026-11-13&sort=author-date&order=desc&per_page=100",
+    "https://api.github.com/search/commits?q=author%3Ad9911%20author-date%3A%3E%3D2026-11-14&sort=author-date&order=desc&per_page=100",
     "https://api.github.com/search/commits?q=author%3Ad9911&sort=author-date&order=desc&per_page=1",
     "https://api.github.com/repos/{owner}/{repo}/languages"
   ]
