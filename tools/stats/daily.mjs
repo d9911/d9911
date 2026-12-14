@@ -23,7 +23,18 @@ export async function refreshDaily(root, { now = new Date(), request = fetch, to
     }
     if (previous.lastSnapshotDay > day) throw new Error('Snapshot marker is newer than the current UTC day');
   }
-  const updated = previous?.lastSnapshotDay !== day;
+  const forceRefresh = process.env.FORCE_REFRESH === 'true';
+
+const updated =
+  forceRefresh ||
+  previous?.lastSnapshotDay !== day;
+
+console.log('Snapshot status:', {
+  currentDay: day,
+  previousDay: previous?.lastSnapshotDay ?? null,
+  forceRefresh,
+  updated,
+});
   const cache = await readJson(path.join(root, config.output, 'language-cache.json'), {});
   // If any API request fails, nothing is written and the previous snapshot stays.
   const { metrics, languageCache } = await collectMetrics(config.login, { request, now: observedAt, token, languageCache: cache });
