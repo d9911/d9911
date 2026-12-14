@@ -1,48 +1,94 @@
 name: Daily profile snapshot
+
 on:
   schedule:
-    # GitHub runs schedules in UTC (the server's day). The new day starts at 00:00 UTC.
-    # Scheduled runs are often delayed or skipped, especially around 00:00 UTC,
-    # so there are many attempts right after midnight plus a few safety nets later.
-    # The first successful run of a UTC day makes the ONE snapshot commit;
-    # every later run that day only refreshes and skips the commit.
-    - cron: '7,37 0-5 * * *'
-    - cron: '23 8,11,14,17,20,23 * * *'
+    # Ежедневное обновление и резервные запуски (UTC)
+    - cron: '17 0,3,6,9,12,15,18,21 * * *'
+
   workflow_dispatch:
+
 permissions:
-  contents: read
+  contents: write
+
 concurrency:
   group: daily-snapshot
   cancel-in-progress: false
+
 jobs:
   snapshot:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      contents: write
+    timeout-minutes: 15
+
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Checkout repository
+        uses: actions/checkout@v6
         with:
           ref: ${{ github.event.repository.default_branch }}
-          persist-credentials: true
-      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
         with:
           node-version: '24'
-      - name: Offline tests
+
+      - name: Run tests
         run: node --test tools/stats/stats.test.mjs
-      - name: Refresh charts; reserve at most one snapshot commit per UTC day
+
+      - name: Generate fresh statistics
         id: snapshot
-        run: node tools/stats/daily.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Resolve the profile owner's commit identity
+          FORCE_REFRESH: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          for attempt in 1 2 3; do
+            if node tools/stats/daily.mjs; then
+              exit 0
+            fi
+
+            echo "Attempt $attempt failed"
+
+            if [ "$attempt" -lt 3 ]; then
+              sleep 30
+            fi
+          done
+
+          exit 1
+
+      - name: Validate generated charts
+        if: steps.snapshot.outputs.updated == 'true'
+        run: |
+          set -e
+
+          for file in today activity languages; do
+            test -s "stats/$file.svg"
+            grep -q '<svg' "stats/$file.svg"
+          done
+
+          node -e "
+            const fs = require('node:fs');
+            const metrics = JSON.parse(
+              fs.readFileSync('stats/metrics.json', 'utf8')
+            );
+            const refresh = JSON.parse(
+              fs.readFileSync('stats/refresh.json', 'utf8')
+            );
+
+            if (metrics.observedAt !== refresh.observedAt) {
+              throw new Error('Statistics timestamp mismatch');
+            }
+
+            console.log('Charts validated successfully');
+          "
+
+      - name: Resolve profile owner
         if: steps.snapshot.outputs.updated == 'true'
         id: author
-        run: node tools/stats/author.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Commit and push the daily snapshot
+        run: node tools/stats/author.mjs
+
+      - name: Publish updated charts
         if: steps.snapshot.outputs.updated == 'true'
         env:
           SNAPSHOT_DAY: ${{ steps.snapshot.outputs.snapshot_day }}
@@ -52,8 +98,33 @@ jobs:
           GIT_COMMITTER_NAME: github-actions[bot]
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
         run: |
-          git add -- stats/today.svg stats/activity.svg stats/languages.svg stats/metrics.json stats/refresh.json stats/language-cache.json README.md
-          git commit -m "chore(stats): daily snapshot ${SNAPSHOT_DAY} [automated]"
-          # If you pushed in the meantime, replay the snapshot on top (no force push).
+          set -e
+
+          git add -- \
+            stats/today.svg \
+            stats/activity.svg \
+            stats/languages.svg \
+            stats/metrics.json \
+            stats/refresh.json \
+            stats/language-cache.json \
+            README.md
+
+          if git diff --cached --quiet; then
+            echo "No changes detected"
+            exit 0
+          fi
+
+          git commit -m "chore(stats): refresh profile charts ${SNAPSHOT_DAY} [automated]"
+
           git pull --rebase origin "${DEFAULT_BRANCH}"
           git push origin "HEAD:${DEFAULT_BRANCH}"
+
+      - name: Build summary
+        env:
+          UPDATED: ${{ steps.snapshot.outputs.updated }}
+          DAY: ${{ steps.snapshot.outputs.snapshot_day }}
+        run: |
+          echo "## Profile statistics" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Date: $DAY" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Updated: $UPDATED" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Trigger: ${{ github.event_name }}" >> "$GITHUB_STEP_SUMMARY"
