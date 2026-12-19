@@ -1,10 +1,11 @@
 {
  "3205": {
-  "pushedAt": "2026-12-18T00:03:47Z",
+  "pushedAt": "2026-12-18T12:44:12Z",
   "bytes": {
-   "JavaScript": 7888,
-   "CSS": 800,
-   "HTML": 567
+   "TypeScript": 28231,
+   "CSS": 9499,
+   "JavaScript": 2608,
+   "HTML": 1387
   }
  },
  "adept-test-task": {
@@ -140,7 +141,7 @@
   }
  },
  "d9911": {
-  "pushedAt": "2026-12-17T00:16:28Z",
+  "pushedAt": "2026-12-18T00:43:55Z",
   "bytes": {
    "JavaScript": 62572,
    "HTML": 32525,
@@ -184,11 +185,15 @@
   }
  },
  "fridge-products": {
-  "pushedAt": "2023-02-25T00:47:58Z",
+  "pushedAt": "2026-12-18T12:42:10Z",
   "bytes": {
-   "JavaScript": 27174,
-   "Handlebars": 7170,
-   "CSS": 29
+   "TypeScript": 96491,
+   "JavaScript": 38406,
+   "SCSS": 27212,
+   "Handlebars": 13874,
+   "Makefile": 2436,
+   "Dockerfile": 1610,
+   "HTML": 1313
   }
  },
  "gamakay-tk75he-macos-rgb": {
@@ -389,12 +394,14 @@
   }
  },
  "NPCIRS-website": {
-  "pushedAt": "2026-12-18T00:04:06Z",
+  "pushedAt": "2026-12-18T12:45:48Z",
   "bytes": {
-   "JavaScript": 18070,
-   "CSS": 1377,
-   "HTML": 778,
-   "Shell": 41
+   "TypeScript": 103745,
+   "SCSS": 19455,
+   "JavaScript": 3863,
+   "Makefile": 2246,
+   "Dockerfile": 728,
+   "HTML": 669
   }
  },
  "obf-minify-build": {
