@@ -141,7 +141,7 @@
   }
  },
  "d9911": {
-  "pushedAt": "2026-12-21T00:27:51Z",
+  "pushedAt": "2026-12-22T02:43:23Z",
   "bytes": {
    "JavaScript": 62572,
    "HTML": 32525,
@@ -150,20 +150,19 @@
   }
  },
  "Dice": {
-  "pushedAt": "2026-12-11T23:33:45Z",
+  "pushedAt": "2026-12-22T13:15:49Z",
   "bytes": {
-   "JavaScript": 20696,
-   "CSS": 14647,
-   "HTML": 7413,
-   "Makefile": 356
+   "JavaScript": 29875,
+   "CSS": 15346,
+   "HTML": 9708
   }
  },
  "DigitRoller": {
-  "pushedAt": "2026-12-11T23:32:56Z",
+  "pushedAt": "2026-12-22T12:40:58Z",
   "bytes": {
-   "JavaScript": 16334,
-   "CSS": 13103,
-   "HTML": 6909
+   "JavaScript": 40006,
+   "CSS": 11031,
+   "HTML": 10487
   }
  },
  "dverifalko": {
@@ -244,27 +243,27 @@
   }
  },
  "i18n-layout-template": {
-  "pushedAt": "2026-08-29T20:40:23Z",
+  "pushedAt": "2026-12-22T14:59:16Z",
   "bytes": {
-   "CSS": 112932,
-   "JavaScript": 84896,
-   "HTML": 19474
+   "CSS": 65766,
+   "JavaScript": 50563,
+   "HTML": 10530
   }
  },
  "IconForge": {
-  "pushedAt": "2026-12-11T23:31:56Z",
+  "pushedAt": "2026-12-22T12:36:59Z",
   "bytes": {
-   "JavaScript": 62186,
-   "HTML": 32951,
-   "CSS": 25806
+   "JavaScript": 49504,
+   "CSS": 14707,
+   "HTML": 13802
   }
  },
  "image64": {
-  "pushedAt": "2026-12-13T21:31:49Z",
+  "pushedAt": "2026-12-22T15:34:58Z",
   "bytes": {
-   "CSS": 14625,
-   "JavaScript": 10773,
-   "HTML": 6838
+   "JavaScript": 34088,
+   "CSS": 15290,
+   "HTML": 9581
   }
  },
  "insurance-online-test": {
@@ -298,12 +297,12 @@
   }
  },
  "KeyChameleon": {
-  "pushedAt": "2026-12-13T21:12:04Z",
+  "pushedAt": "2026-12-22T16:36:04Z",
   "bytes": {
-   "JavaScript": 151288,
-   "HTML": 109443,
-   "CSS": 94016,
-   "Python": 972
+   "JavaScript": 185732,
+   "CSS": 33782,
+   "HTML": 24543,
+   "Python": 976
   }
  },
  "KeyScribe": {
@@ -368,11 +367,11 @@
   }
  },
  "MarkMirror": {
-  "pushedAt": "2026-12-11T23:30:50Z",
+  "pushedAt": "2026-12-22T16:20:49Z",
   "bytes": {
-   "JavaScript": 249710,
-   "CSS": 46390,
-   "HTML": 34818
+   "JavaScript": 241593,
+   "CSS": 44963,
+   "HTML": 28807
   }
  },
  "nest-rmq-telegram": {
@@ -502,12 +501,12 @@
   }
  },
  "Resize_Checker": {
-  "pushedAt": "2026-12-16T23:29:48Z",
+  "pushedAt": "2026-12-22T13:35:50Z",
   "bytes": {
-   "HTML": 37747,
-   "TypeScript": 16510,
-   "CSS": 6351,
-   "JavaScript": 5261,
+   "HTML": 38343,
+   "TypeScript": 16870,
+   "CSS": 6513,
+   "JavaScript": 5405,
    "SCSS": 4491,
    "Makefile": 499
   }
@@ -564,10 +563,11 @@
   }
  },
  "stars": {
-  "pushedAt": "2026-12-11T23:12:06Z",
+  "pushedAt": "2026-12-22T13:01:19Z",
   "bytes": {
-   "HTML": 18917,
-   "CSS": 7520
+   "JavaScript": 19615,
+   "CSS": 10977,
+   "HTML": 9481
   }
  },
  "startPixiJs": {
@@ -598,19 +598,19 @@
   }
  },
  "TextAnalyzer": {
-  "pushedAt": "2026-12-11T23:20:10Z",
+  "pushedAt": "2026-12-22T15:36:00Z",
   "bytes": {
-   "JavaScript": 60564,
-   "HTML": 60530,
-   "CSS": 52486
+   "JavaScript": 61580,
+   "CSS": 14982,
+   "HTML": 11716
   }
  },
  "TextAnalyzerArchive": {
-  "pushedAt": "2026-08-29T20:41:25Z",
+  "pushedAt": "2026-12-22T15:01:10Z",
   "bytes": {
-   "JavaScript": 20153,
-   "HTML": 19739,
-   "CSS": 15266
+   "JavaScript": 20713,
+   "CSS": 15295,
+   "HTML": 10276
   }
  },
  "TextIPA": {
