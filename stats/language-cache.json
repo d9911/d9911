@@ -9,10 +9,13 @@
   }
  },
  "adept-test-task": {
-  "pushedAt": "2023-03-15T06:41:19Z",
+  "pushedAt": "2026-12-24T18:08:36Z",
   "bytes": {
-   "JavaScript": 32177,
-   "HTML": 517
+   "JavaScript": 52644,
+   "CSS": 13896,
+   "HTML": 7151,
+   "Makefile": 419,
+   "Batchfile": 307
   }
  },
  "ai-interface": {
@@ -141,7 +144,7 @@
   }
  },
  "d9911": {
-  "pushedAt": "2026-12-23T01:27:44Z",
+  "pushedAt": "2026-12-24T01:32:10Z",
   "bytes": {
    "JavaScript": 62572,
    "HTML": 32525,
@@ -166,11 +169,11 @@
   }
  },
  "dverifalko": {
-  "pushedAt": "2023-06-27T10:12:45Z",
+  "pushedAt": "2026-12-24T21:57:30Z",
   "bytes": {
-   "HTML": 634512,
-   "JavaScript": 10191,
-   "CSS": 4773
+   "JavaScript": 128432,
+   "CSS": 24827,
+   "HTML": 17893
   }
  },
  "FocusWord": {
@@ -215,7 +218,7 @@
   }
  },
  "glass": {
-  "pushedAt": "2026-12-23T17:58:16Z",
+  "pushedAt": "2026-12-24T07:43:26Z",
   "bytes": {
    "JavaScript": 996981,
    "TypeScript": 128008,
@@ -305,15 +308,17 @@
   }
  },
  "KeyScribe": {
-  "pushedAt": "2026-12-24T00:43:06Z",
+  "pushedAt": "2026-12-24T15:27:20Z",
   "bytes": {
-   "Rust": 168824,
-   "Python": 28573,
-   "JavaScript": 2656,
-   "Inno Setup": 912,
+   "Rust": 316646,
+   "Python": 50631,
+   "Shell": 4546,
+   "NSIS": 3749,
+   "JavaScript": 2646,
+   "Batchfile": 887,
+   "Dockerfile": 810,
    "Makefile": 466,
-   "PowerShell": 442,
-   "Shell": 161
+   "PowerShell": 165
   }
  },
  "landing-backend": {
@@ -414,15 +419,21 @@
    "HTML": 669
   }
  },
- "obf-minify-build": {
-  "pushedAt": "2026-12-23T09:23:37Z",
+ "NumSqueeze": {
+  "pushedAt": "2026-12-24T21:58:25Z",
   "bytes": {
-   "JavaScript": 102684,
-   "HTML": 7214,
-   "Shell": 4516,
-   "CSS": 1595,
-   "Makefile": 493,
-   "Dockerfile": 110
+   "JavaScript": 86155,
+   "HTML": 16045,
+   "CSS": 15047
+  }
+ },
+ "obf-minify-build": {
+  "pushedAt": "2026-12-24T18:02:30Z",
+  "bytes": {
+   "JavaScript": 148060,
+   "HTML": 13050,
+   "CSS": 10937,
+   "Makefile": 493
   }
  },
  "Onellect-test-task": {
@@ -598,15 +609,19 @@
   }
  },
  "telegram-my-id": {
-  "pushedAt": "2026-10-26T16:04:04Z",
+  "pushedAt": "2026-12-24T16:41:56Z",
   "bytes": {
-   "Rust": 193232,
-   "Python": 29647,
-   "JavaScript": 2410,
-   "Inno Setup": 912,
-   "PowerShell": 482,
-   "Makefile": 365,
-   "Shell": 161
+   "Rust": 257234,
+   "Python": 49169,
+   "JavaScript": 33577,
+   "CSS": 11981,
+   "HTML": 7716,
+   "NSIS": 3865,
+   "Shell": 2816,
+   "Batchfile": 895,
+   "Dockerfile": 809,
+   "Makefile": 769,
+   "PowerShell": 480
   }
  },
  "test-tasks-geoserver": {
@@ -634,12 +649,13 @@
   }
  },
  "TextIPA": {
-  "pushedAt": "2026-12-16T19:32:07Z",
+  "pushedAt": "2026-12-24T13:39:09Z",
   "bytes": {
-   "TypeScript": 270717,
-   "CSS": 53532,
-   "HTML": 899,
-   "Makefile": 418
+   "TypeScript": 304574,
+   "CSS": 58429,
+   "HTML": 2661,
+   "JavaScript": 2078,
+   "Makefile": 439
   }
  },
  "tic-tac-toe-random": {
